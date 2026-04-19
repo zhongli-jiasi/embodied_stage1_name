@@ -1,1 +1,2 @@
-# ASTA具身智能部Stage1任务
+# ASTA Stage1 Task
+Linux, Git, Python/C++, ROS 基础练习
