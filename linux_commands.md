@@ -1,1 +1,1 @@
-mkdir, touch, cp, grep, tar, chmod 等命令
+mkdir, touch, cp, grep, tar, chmod 
